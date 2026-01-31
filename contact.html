@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — SHOPOVA</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ========== TOAST ========== -->
+<div id="toast">
+  <span class="toast-icon">✓</span>
+  <span class="toast-msg"></span>
+</div>
+
+<!-- ========== HEADER ========== -->
+<header>
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">SHOP<span>OVA</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+        <a href="cart.html" class="cart-btn" aria-label="Shopping cart">
+          🛒
+          <span class="cart-badge" style="display:none">0</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- ========== PAGE HERO ========== -->
+<div class="page-hero">
+  <div class="container">
+    <h1>Get in Touch</h1>
+    <p>We'd love to hear from you — questions, feedback, or just a hello</p>
+  </div>
+</div>
+
+<!-- ========== CONTACT LAYOUT ========== -->
+<div class="container">
+  <div class="contact-layout">
+
+    <!-- LEFT: Info -->
+    <div class="contact-info">
+      <h2>We're here<br>to help.</h2>
+      <p>Whether you have a question about an order, need product guidance, or simply want to say hi — our team is ready to assist you within 24 hours.</p>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📍</div>
+        <div>
+          <h4>Visit Us</h4>
+          <p>123 Commerce Street, Suite 400<br>San Francisco, CA 94105</p>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📧</div>
+        <div>
+          <h4>Email Us</h4>
+          <p>hello@shopova.com<br>support@shopova.com</p>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📞</div>
+        <div>
+          <h4>Call Us</h4>
+          <p>+1 (415) 555-0192<br>Mon – Fri, 9am – 6pm PST</p>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">🕐</div>
+        <div>
+          <h4>Business Hours</h4>
+          <p>Monday – Friday: 9:00 AM – 6:00 PM<br>Saturday: 10:00 AM – 4:00 PM</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Form -->
+    <div class="contact-form-wrap">
+      <h3>Send Us a Message</h3>
+      <p>Fill in the details below and we'll get back to you as soon as possible.</p>
+
+      <!-- The Form -->
+      <form id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="contactName">Full Name *</label>
+            <input type="text" id="contactName" placeholder="John Doe" />
+            <span class="error-msg">Please enter your full name (min. 2 characters)</span>
+          </div>
+          <div class="form-group">
+            <label for="contactEmail">Email Address *</label>
+            <input type="email" id="contactEmail" placeholder="you@example.com" />
+            <span class="error-msg">Please enter a valid email address</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="contactSubject">Subject *</label>
+          <select id="contactSubject">
+            <option value="" disabled selected>Select a topic</option>
+            <option value="order">Order Inquiry</option>
+            <option value="product">Product Question</option>
+            <option value="shipping">Shipping & Delivery</option>
+            <option value="return">Returns & Exchanges</option>
+            <option value="feedback">Feedback</option>
+            <option value="other">Other</option>
+          </select>
+          <span class="error-msg">Please select a subject</span>
+        </div>
+
+        <div class="form-group">
+          <label for="contactMessage">Message *</label>
+          <textarea id="contactMessage" placeholder="Tell us how we can help..."></textarea>
+          <span class="error-msg">Please enter a message (min. 10 characters)</span>
+        </div>
+
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+
+      <!-- Success State (shown after valid submit) -->
+      <div class="form-success" id="formSuccess">
+        <div class="form-success-icon">✉️</div>
+        <h4>Message Sent!</h4>
+        <p>Thank you for reaching out. A member of our team will be in touch with you within 24 hours.</p>
+        <button class="btn btn-outline" onclick="resetForm()" style="margin-top:20px">Send Another</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ========== FOOTER ========== -->
+<footer style="margin-top:40px">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">SHOP<span>OVA</span></a>
+        <p>A curated marketplace for refined essentials. Every piece chosen with care.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Shop</h5>
+        <a href="index.html">All Products</a>
+        <a href="index.html">New Arrivals</a>
+        <a href="index.html">Sale</a>
+      </div>
+      <div class="footer-col">
+        <h5>Help</h5>
+        <a href="contact.html">Contact Us</a>
+        <a href="#">Shipping Info</a>
+        <a href="#">Returns</a>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a href="#">About Us</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 SHOPOVA. All rights reserved.</p>
+      <p>Designed with intention.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+<script>
+  function resetForm() {
+    document.getElementById("formSuccess").classList.remove("show");
+    document.getElementById("contactForm").style.display = "block";
+    document.getElementById("contactForm").reset();
+  }
+</script>
+</body>
+</html>
